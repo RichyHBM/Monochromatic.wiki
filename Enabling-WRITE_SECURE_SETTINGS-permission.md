@@ -1,4 +1,16 @@
-**You must have developer options and USB debugging enabled on the device.**
+### Setting up adb
+To use adb with your device, you’ll need to enable developer options and USB debugging:
+
+* Open Settings, and select "About".
+* Tap on "Build number" seven times.
+* Go back, and select "Developer options". Depending on the version of android this may be under the general settings options of your phone, or under system.
+* Scroll down, and check the "Android debugging" entry under "Debugging".
+* Plug your device into your computer.
+* On the computer, open up a terminal/command prompt and type adb devices.
+* A dialog should show on your device, asking you to allow usb debugging, choose "OK" (and optionally if you are on your computer you may check "always allow").
+
+**You must have developer options and USB debugging enabled on the device for this to work.**
+## Using ADB
 
 Download the official package for your OS from the [Android Developer Web site](https://developer.android.com/studio/releases/platform-tools.html).
 
